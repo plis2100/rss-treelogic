@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Treelogic - Noticias</title>
+    <link>https://www.treelogic.com/es/noticias.html</link>
+    <description>Últimas noticias publicadas por Treelogic</description>
+    <language>es-es</language>
+    <lastBuildDate>Fri, 31 Jul 2026 12:00:00 +0000</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/plis2100/rss-treelogic/main/treelogic.xml"
+               rel="self"
+               type="application/rss+xml"/>
+    <item>
+      <title>Treelogic comienza su participación en HUMANIA, proyecto de inteligencia artificial responsable del Programa Misiones 2025 del CDTI</title>
+      <link>https://www.treelogic.com/es/HUMANIA_IA-responsable.html</link>
+      <guid isPermaLink="false">532426395ea45bc78f3a808d563af938391965258d930c58c124609a2dc2b31e</guid>
+      <pubDate>Fri, 31 Jul 2026 12:00:00 +0000</pubDate>
+      <description>La compañía lidera la actividad de seguridad, robustez y protección de sistemas de IA de alto riesgo, con una subvención del CDTI de 524.248,37 euros.</description>
+    </item>
+    <item>
+      <title>Link Securities analiza la solidez financiera de Treelogic como base para su crecimiento en eHealth e IA &amp; Ciberseguridad</title>
+      <link>https://www.estrategiasdeinversion.com/analisis/los-brokers-recomiendan/recomendaciones-espana/potencial-del-70-para-esta-compania-del-continuo-n-935213</link>
+      <guid isPermaLink="false">efac35e98c0030365b16eea2b18b90c828288d47b464d80255837cd0780a9eaa</guid>
+      <pubDate>Wed, 15 Jul 2026 12:00:00 +0000</pubDate>
+      <description>Estrategias de Inversión recoge el análisis de Link Securities, que destaca la notable mejora en la estructura financiera de Treelogic durante 2025 -el patrimonio neto creció de 851.000 a 3.347.000 euros y la deuda financiera neta se redujo de 2.277.000 a 710.000 euros- como catalizador clave para el periodo 2026-2027.</description>
+    </item>
+    <item>
+      <title>Marcelino Cortina habla en Estrategias de Inversión sobre las tres grandes palancas de crecimiento de Treelogic: IA, ciberseguridad y eSalud.</title>
+      <link>https://www.estrategiasdeinversion.com/analisis/bolsa-y-mercados/el-experto-opina/treelogic-vemos-en-la-ia-la-ciberseguridad-y-la-n-930555</link>
+      <guid isPermaLink="false">f3b1634258f6dcd716784de2277de715d649de8d83bca02aa6c03075ad044b04</guid>
+      <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
+      <description>Marcelino Cortina habla en Estrategias de Inversión sobre las tres grandes palancas de crecimiento de Treelogic: IA, ciberseguridad y eSalud.</description>
+    </item>
+    <item>
+      <title>Treelogic en el Foro Medcap 2026 de BME</title>
+      <link>https://youtu.be/GPMo4zzCo8M</link>
+      <guid isPermaLink="false">3fca1a30104cce4cb7e8bd786b3e1daea4438307c6700a333ec5bcdf436fcecc</guid>
+      <pubDate>Thu, 28 May 2026 12:00:00 +0000</pubDate>
+      <description>Treelogic ha participado en las Discovery Meetings de la edición 2026 del Foro Medcap, evento organizado por BME como punto de encuentro entre las principales empresas de mediana y pequeña capitalización con inversores institucionales, nacionales e internacionales. Más información</description>
+    </item>
+    <item>
+      <title>Treelogic, adjudicataria del contrato de mantenimiento y soporte del sistema de gestión de la investigación de la Universidad de La Laguna</title>
+      <link>https://www.treelogic.com/es/treelogic_la-laguna.html</link>
+      <guid isPermaLink="false">602812164556855eca0dad5bd413d86e45beb98d905d68ae4fd0acbb38b4dde7</guid>
+      <pubDate>Fri, 15 May 2026 12:00:00 +0000</pubDate>
+      <description>La compañía desplegará una plataforma basada en el estándar Hércules SGI, migrará la información del sistema actual y prestará servicios de soporte y evolutivos durante 24 meses, prorrogables por otros 24, por un importe total de 284.000 euros. Más información</description>
+    </item>
+    <item>
+      <title>Treelogic cierra 2025 con crecimiento en ingresos, rentabilidad positiva y refuerzo de su estructura financiera</title>
+      <link>https://www.treelogic.com/es/treelogic_resultados-2025.html</link>
+      <guid isPermaLink="false">db5fe6a128d126059e231ce2fa2a0ca067c8fdd004eba3df90c4d93d4c7f4367</guid>
+      <pubDate>Wed, 29 Apr 2026 12:00:00 +0000</pubDate>
+      <description>La compañía alcanza 8,60 M€ de ingresos totales, mejora el EBITDA comparable y el beneficio neto, y eleva su patrimonio neto hasta 3,35 M€. Más información</description>
+    </item>
+    <item>
+      <title>“Veníamos creciendo, pero llegó un punto en el que queríamos hacer más cosas y nos faltaba músculo para dar el siguiente salto” - Entrevista a Marcelino Cortina en Conecta</title>
+      <link>https://www.conectaindustria.es/articulo/innovacion/veniamos-creciendo-llego-punto-que-queriamos-hacer-mas-cosas-nos-faltaba-musculo-dar-siguiente-salto/20260427082444014172.html</link>
+      <guid isPermaLink="false">2ea7cd536cec2804724671e9b3895aa0f704c3a9bab859453628eee1fcbaa75b</guid>
+      <pubDate>Mon, 27 Apr 2026 12:00:00 +0000</pubDate>
+      <description>En esta entrevista, Marcelino Cortina, CEO de Treelogic, explica el momento que vive la compañía tras su salida a BME Growth: una etapa en la que el acceso a capital abre la puerta a la expansión internacional, la adquisición de empresas y el avance hacia un modelo de negocio más centrado en producto propio.</description>
+    </item>
+    <item>
+      <title>Treelogic implanta el sistema de triaje en la Clínica Imbanaco de Cali</title>
+      <link>https://www.treelogic.com/es/set_imbanaco.html</link>
+      <guid isPermaLink="false">c1d142ebadc14afc81a78a82701aae13960d33d7fb24a1288ed16caa4ae339de</guid>
+      <pubDate>Wed, 15 Apr 2026 12:00:00 +0000</pubDate>
+      <description>El hospital colombiano incorpora el Sistema Estructurado de Triaje SET para optimizar la clasificación de pacientes en su servicio de urgencias, consolidando la expansión de Treelogic en Colombia y con ello en Latinoamérica. Más información</description>
+    </item>
+    <item>
+      <title>Treelogic se incorpora al consorcio CIRTEXCAM para desarrollar sistemas de clasificación de residuos textiles mediante inteligencia artificial</title>
+      <link>https://www.treelogic.com/es/treelogic_cirtexcam.html</link>
+      <guid isPermaLink="false">50a9719574b0d65e0891eec6605f8ada2560603d33b87306fbb33b856e731aba</guid>
+      <pubDate>Fri, 03 Apr 2026 12:00:00 +0000</pubDate>
+      <description>Treelogic lidera el desarrollo de modelos de visión por computador y clasificación multiespectral en un proyecto de I+D+i público-privado financiado por la Comunidad de Madrid y cofinanciado por fondos FEDER.</description>
+    </item>
+    <item>
+      <title>Treelogic inicia su cotización en BME</title>
+      <link>https://www.treelogic.com/es/treelogic_cotizacion.html</link>
+      <guid isPermaLink="false">1dcbd2a594a1a210a394520b7c907db7298b8ef24bddba4626b28bdfb73b6822</guid>
+      <pubDate>Fri, 16 Jan 2026 12:00:00 +0000</pubDate>
+      <description>Treelogic protagoniza la primera incorporación a BME Growth en 2026, con el tradicional toque de campana, reforzando su posicionamiento como compañía tecnológica orientada al crecimiento y la innovación. Más información</description>
+    </item>
+    <item>
+      <title>El Sistema Estructurado de Triaje SET seleccionado para integrar la la nueva plataforma omnicanal del Centro de Contacto de Urgencias en Salud de Bogotá (Colombia)</title>
+      <link>https://www.treelogic.com/es/set_colombia.html</link>
+      <guid isPermaLink="false">3f72475af841d3814de5ecb4b5155e79464c931b9db959dae1f7b657ed080dbc</guid>
+      <pubDate>Thu, 04 Dec 2025 12:00:00 +0000</pubDate>
+      <description>Un proyecto estratégico que transformará la manera en que la ciudadanía accede a servicios críticos de salud a través de una plataforma verdaderamente omnicanal, moderna y centrada en el usuario.</description>
+    </item>
+  </channel>
+</rss>
