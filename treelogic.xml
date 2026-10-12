@@ -6,10 +6,17 @@
     <link>https://www.treelogic.com/es/noticias.html</link>
     <description>Últimas noticias publicadas por Treelogic</description>
     <language>es-es</language>
-    <lastBuildDate>Fri, 31 Jul 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 07 Oct 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/plis2100/rss-treelogic/main/treelogic.xml"
                rel="self"
                type="application/rss+xml"/>
+    <item>
+      <title>Treelogic: “Queremos preparar el despegue vía crecimiento inorgánico”</title>
+      <link>https://www.estrategiasdeinversion.com/actualidad/noticias/empresas/queremos-preparar-el-despegue-via-crecimiento-n-957405</link>
+      <guid isPermaLink="false">8efed25901af90e257db4d1773becf06cedfc45436f54d4517a37380f0a29b81</guid>
+      <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
+      <description>Marcelino Cortina, CEO de Treelogic, explica en esta entrevista en Estrategias de Inversión cómo el salto al mercado cotizado está facilitando sus planes de crecimiento y detalla los tres motores sobre los que quiere apoyar la próxima fase del grupo: salud digital, inteligencia artificial aplicada a grandes clientes y ciberseguridad. Más información</description>
+    </item>
     <item>
       <title>Treelogic comienza su participación en HUMANIA, proyecto de inteligencia artificial responsable del Programa Misiones 2025 del CDTI</title>
       <link>https://www.treelogic.com/es/HUMANIA_IA-responsable.html</link>
