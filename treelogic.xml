@@ -6,10 +6,17 @@
     <link>https://www.treelogic.com/es/noticias.html</link>
     <description>Últimas noticias publicadas por Treelogic</description>
     <language>es-es</language>
-    <lastBuildDate>Wed, 07 Oct 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 16 Oct 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/plis2100/rss-treelogic/main/treelogic.xml"
                rel="self"
                type="application/rss+xml"/>
+    <item>
+      <title>Red.es financia IRAS-IA, el proyecto de Treelogic para predecir infecciones hospitalarias</title>
+      <link>https://www.treelogic.com/es/IRAS-IA.html</link>
+      <guid isPermaLink="false">f6bcda9dc2ad8bcf6eb87b49a52e188ba34a091886129d6761bc0114399a3323</guid>
+      <pubDate>Fri, 16 Oct 2026 12:00:00 +0000</pubDate>
+      <description>Red.es financia IRAS-IA, el proyecto de Treelogic para predecir infecciones hospitalarias</description>
+    </item>
     <item>
       <title>Treelogic: “Queremos preparar el despegue vía crecimiento inorgánico”</title>
       <link>https://www.estrategiasdeinversion.com/actualidad/noticias/empresas/queremos-preparar-el-despegue-via-crecimiento-n-957405</link>
