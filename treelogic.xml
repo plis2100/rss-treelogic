@@ -6,16 +6,37 @@
     <link>https://www.treelogic.com/es/noticias.html</link>
     <description>Últimas noticias publicadas por Treelogic</description>
     <language>es-es</language>
-    <lastBuildDate>Fri, 16 Oct 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/plis2100/rss-treelogic/main/treelogic.xml"
                rel="self"
                type="application/rss+xml"/>
+    <item>
+      <title>Treelogic obtiene una ayuda de Red.es para CertIA, una plataforma para evaluar y certificar modelos de inteligencia artificial</title>
+      <link>https://www.treelogic.com/es/CertIA.html</link>
+      <guid isPermaLink="false">8e46eb0295426cf6ace099d02e5b08379deb49262f012dbe1f2aff196dca42d1</guid>
+      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
+      <description>Treelogic obtiene una ayuda de Red.es para CertIA, una plataforma para evaluar y certificar modelos de inteligencia artificial</description>
+    </item>
+    <item>
+      <title>Treelogic obtiene una ayuda de Red.es para FED4DATA, un proyecto de aprendizaje federado en espacios de datos</title>
+      <link>https://www.treelogic.com/es/FED4DATA.html</link>
+      <guid isPermaLink="false">331f52f0742bcc9467a4812a542c233f58bf7a0c1913da17de60a9a9c7bd24a9</guid>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 +0000</pubDate>
+      <description>El proyecto, financiado dentro del programa RedIA Empresas, busca que varias organizaciones entrenen modelos de inteligencia artificial de forma conjunta sin compartir sus datos originales..</description>
+    </item>
+    <item>
+      <title>Joyas de BME Growth: cinco compañías que apuestan por la innovación, la internacionalización y el crecimiento rentable</title>
+      <link>https://www.estrategiasdeinversion.com/analisis/bolsa-y-mercados/informes/joyas-de-bme-growth-cinco-companias-que-apuestan-n-968771</link>
+      <guid isPermaLink="false">99f8e11317c1e8b0b7d77f3422b37db90c4de90c8e0fdf8dc952cb48c4536e54</guid>
+      <pubDate>Thu, 12 Nov 2026 12:00:00 +0000</pubDate>
+      <description>En este especial, Estrategias de Inversión analiza cinco compañías de BME, entre ellas Treelogic. Más información</description>
+    </item>
     <item>
       <title>Red.es financia IRAS-IA, el proyecto de Treelogic para predecir infecciones hospitalarias</title>
       <link>https://www.treelogic.com/es/IRAS-IA.html</link>
       <guid isPermaLink="false">f6bcda9dc2ad8bcf6eb87b49a52e188ba34a091886129d6761bc0114399a3323</guid>
       <pubDate>Fri, 16 Oct 2026 12:00:00 +0000</pubDate>
-      <description>Red.es financia IRAS-IA, el proyecto de Treelogic para predecir infecciones hospitalarias</description>
+      <description>Treelogic desarrolla IRAS-IA, una solución de inteligencia artificial para la predicción temprana de infecciones relacionadas con la asistencia sanitaria, con el respaldo de una ayuda de Red.es de 415.298 euros, cofinanciada por el Fondo Europeo de Desarrollo Regional (FEDER).</description>
     </item>
     <item>
       <title>Treelogic: “Queremos preparar el despegue vía crecimiento inorgánico”</title>
