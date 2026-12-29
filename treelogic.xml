@@ -6,10 +6,17 @@
     <link>https://www.treelogic.com/es/noticias.html</link>
     <description>Últimas noticias publicadas por Treelogic</description>
     <language>es-es</language>
-    <lastBuildDate>Thu, 26 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/plis2100/rss-treelogic/main/treelogic.xml"
                rel="self"
                type="application/rss+xml"/>
+    <item>
+      <title>Treelogic sigue creciendo en Uruguay y amplía su presencia en la sanidad pública con el Hospital de Paysandú</title>
+      <link>https://www.treelogic.com/es/Triaje_Paysandu.html</link>
+      <guid isPermaLink="false">58dc0a695ec32e774acb3d3eac3f234362fd497e82ccefdd4225e3a087e39594</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Treelogic ha resultado adjudicataria del contrato para implantar el Sistema Estructurado de Triaje (SET) en el Hospital Escuela del Litoral Luis Galán y Rocha, el hospital departamental de ASSE en Paysandú. Con este contrato, la compañía estará presente en cinco hospitales uruguayos y refuerza su presencia en la red pública del país.</description>
+    </item>
     <item>
       <title>Treelogic obtiene una ayuda de Red.es para CertIA, una plataforma para evaluar y certificar modelos de inteligencia artificial</title>
       <link>https://www.treelogic.com/es/CertIA.html</link>
